@@ -57,7 +57,7 @@ implementacji VT z jądra konsolą w przestrzeni użytkownika.
 
 %prep
 %setup -q
-%patch1 -p1
+%patch -P1 -p1
 
 %build
 %{__libtoolize}
