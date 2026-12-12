@@ -37,13 +37,10 @@ BuildRequires:	tar >= 1:1.22
 BuildRequires:	xorg-lib-libxkbcommon-devel >= 0.2.0
 BuildRequires:	xz
 Requires:	udev-libs >= 1:172
-Obsoletes:	kmscon-devel
-Obsoletes:	kmscon-libs
-Obsoletes:	kmscon-static
+Obsoletes:	kmscon-devel < 8
+Obsoletes:	kmscon-libs < 8
+Obsoletes:	kmscon-static < 8
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
-
-# log symbols in convenience libkmscon_core.la/main
-%define		skip_post_check_so	libuterm.so.*
 
 %description
 Kmscon is a simple terminal emulator based on Linux kernel mode
